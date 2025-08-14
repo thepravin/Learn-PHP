@@ -1,6 +1,6 @@
 services:
   web:
-    image: php:apache
+    build: ./docker/web
     volumes:
       - ./:/var/www/html/   
     ports:
