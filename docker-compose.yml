@@ -1,0 +1,19 @@
+services:
+  web:
+    image: php:apache
+    volumes:
+      - ./:/var/www/html/   
+    ports:
+      - "80:80"             
+  db:
+    image: mysql:latest
+    volumes:
+      - db:/var/lib/mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: "21141217"  
+      MYSQL_DATABASE: learndb
+      # MYSQL_USER: root
+      # MYSQL_PASSWORD: "21141217"
+
+volumes:
+  db:
